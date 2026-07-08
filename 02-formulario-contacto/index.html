@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2: Formulario de Contacto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>Contacto</h1>
+            <p>Escríbenos y nos pondremos en contacto contigo lo antes posible.</p>
+        </header>
+
+        <!-- 
+          TODO: Complete el formulario de contacto con las siguientes especificaciones.
+          Use labels para cada input vinculados a través del atributo 'for' y el 'id' del input.
+        -->
+        <form action="#" method="POST" class="contact-form">
+            
+            <!-- 1. Campo de Nombre Completo (Texto, obligatorio) -->
+            <div class="form-group">
+                <label for="nombre">Nombre Completo *</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Ej. Juan Pérez">
+            </div>
+
+            <!-- 2. Campo de Correo Electrónico (Email, obligatorio) -->
+            <div class="form-group">
+                <label for="email">Correo Electrónico *</label>
+                <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
+            </div>
+
+            <!-- 3. Campo de Teléfono (Teléfono, opcional) -->
+            <div class="form-group">
+                <label for="telefono">Teléfono (Opcional)</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Ej. +34 600 000 000">
+            </div>
+
+            <!-- 4. Asunto (Select, obligatorio) -->
+            <div class="form-group">
+                <label for="asunto">Motivo de la consulta *</label>
+                <select id="asunto" name="asunto" required>
+                    <option value="" disabled selected>Selecciona una opción</option>
+                    <option value="soporte">Soporte Técnico</option>
+                    <option value="ventas">Ventas y Cotizaciones</option>
+                    <option value="general">Consulta General</option>
+                </select>
+            </div>
+
+            <!-- 5. Mensaje (Textarea, obligatorio, minlength de 10 caracteres) -->
+            <div class="form-group">
+                <label for="mensaje">Mensaje *</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required minlength="10" placeholder="Escribe tu mensaje aquí (mínimo 10 caracteres)..."></textarea>
+            </div>
+
+            <!-- 6. Aceptación de Términos (Checkbox, obligatorio) -->
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="terminos" name="terminos" required>
+                <label for="terminos">Acepto los términos y condiciones de privacidad *</label>
+            </div>
+
+            <!-- 7. Botón de Envío -->
+            <button type="submit" class="btn-submit">Enviar Mensaje</button>
+        </form>
+    </main>
+
+</body>
+</html>

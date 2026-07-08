@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 5: Landing Page Responsive</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Carga de tipografía opcional desde Google Fonts para mejor estética -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Menú de Navegación -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">SaaS<span>App</span></div>
+            <nav class="main-nav">
+                <a href="#inicio">Inicio</a>
+                <a href="#caracteristicas">Características</a>
+                <a href="#precios">Precios</a>
+                <a href="#contacto" class="btn-nav-cta">Pruébalo Gratis</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección Héroe (Hero Section) -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Simplifica tu flujo de trabajo diario</h1>
+                <p>La plataforma definitiva para gestionar tus proyectos, comunicarte con tu equipo y entregar resultados increíbles a tiempo.</p>
+                <div class="hero-actions">
+                    <a href="#contacto" class="btn-primary">Comenzar Ahora</a>
+                    <a href="#demo" class="btn-secondary">Ver Demostración</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop&q=80" alt="Plataforma de trabajo en equipo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Características (Features Grid) -->
+    <section id="caracteristicas" class="features-section">
+        <div class="features-container">
+            <header class="section-header">
+                <h2>Diseñado para el futuro del trabajo</h2>
+                <p>Nuestra suite de herramientas te ayuda a optimizar cada paso de tu proceso creativo.</p>
+            </header>
+
+            <!-- 
+              TODO: En styles.css, estructura este grid de características.
+              Debe tener 3 columnas en escritorio y colapsar a 1 en dispositivos móviles.
+            -->
+            <div class="features-grid">
+                
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Velocidad Increíble</h3>
+                    <p>Accede a tus datos instantáneamente con nuestro motor en la nube ultra optimizado y sin latencias.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Seguridad de Nivel Bancario</h3>
+                    <p>Toda tu información está cifrada de extremo a extremo para garantizar la privacidad y tranquilidad de tu negocio.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Reportes Avanzados</h3>
+                    <p>Genera reportes detallados y gráficos interactivos con un solo clic para tomar mejores decisiones informadas.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 SaaSApp. Todos los derechos reservados.</p>
+            <div class="footer-links">
+                <a href="#privacidad">Privacidad</a>
+                <a href="#terminos">Términos</a>
+                <a href="#soporte">Soporte</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

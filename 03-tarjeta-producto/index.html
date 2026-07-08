@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3: Tarjeta de Producto (Flexbox)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="page-container">
+        <!-- 
+          Contenedor de la Tarjeta del Producto
+          TODO: Edita los estilos en styles.css para que esta tarjeta sea flexible y responsiva.
+        -->
+        <article class="product-card">
+            
+            <!-- Imagen del Producto -->
+            <div class="product-badge">Nuevo</div>
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=80" alt="Auriculares Inalámbricos Premium" class="product-image">
+            
+            <!-- Contenido de la Tarjeta -->
+            <div class="product-info">
+                <span class="product-category">Audio & Sonido</span>
+                <h2 class="product-title">Auriculares Inalámbricos Pro</h2>
+                <p class="product-description">Experimenta un sonido de alta fidelidad con cancelación de ruido activa inteligente y hasta 40 horas de autonomía de batería continua.</p>
+                
+                <!-- Contenedor para Precio y Botón (Alinear con Flexbox horizontal) -->
+                <div class="product-purchase">
+                    <div class="price-container">
+                        <span class="price-discount">$129.99</span>
+                        <span class="price-original">$189.99</span>
+                    </div>
+                    <button class="btn-buy">Añadir al carrito</button>
+                </div>
+            </div>
+
+        </article>
+    </main>
+
+</body>
+</html>

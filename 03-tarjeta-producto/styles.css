@@ -1,0 +1,152 @@
+/* Stylesheet para Ejercicio 3 */
+
+/* Estilos Generales de la Página */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f3f4f6;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* 
+  =========================================
+  TODO: COMPLETA ESTOS ESTILOS USANDO FLEXBOX
+  =========================================
+*/
+
+/* Contenedor de la Tarjeta */
+.product-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    width: 350px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+    /* Configura flexbox para apilar los elementos verticalmente */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Efecto Hover para levantar la tarjeta */
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Insignia / Badge "Nuevo" */
+.product-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #3b82f6;
+    color: #ffffff;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    z-index: 10;
+}
+
+/* Imagen del Producto */
+.product-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; /* Ajusta la imagen sin deformar */
+}
+
+/* Contenido de la Tarjeta */
+.product-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Permite que este contenedor llene el espacio disponible */
+}
+
+.product-category {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #9ca3af;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    margin-bottom: 5px;
+}
+
+.product-title {
+    margin: 0 0 10px 0;
+    font-size: 1.3rem;
+    color: #1f2937;
+    font-weight: 700;
+}
+
+.product-description {
+    font-size: 0.875rem;
+    color: #4b5563;
+    line-height: 1.5;
+    margin: 0 0 20px 0;
+    flex-grow: 1; /* Empuja el contenedor de compra hacia abajo de manera uniforme */
+}
+
+/* Contenedor de Compra (Precio y Botón) */
+.product-purchase {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f3f4f6;
+    padding-top: 15px;
+}
+
+/* Contenedor de Precio */
+.price-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.price-discount {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #059669; /* Verde esmeralda */
+}
+
+.price-original {
+    font-size: 0.85rem;
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+/* Botón de Compra */
+.btn-buy {
+    background-color: #1f2937;
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-buy:hover {
+    background-color: #374151;
+}
+
+.btn-buy:active {
+    transform: scale(0.95);
+}
